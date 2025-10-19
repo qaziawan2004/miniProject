@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@google-ai/generativelanguage": "^3.5.0"
+  }
+}

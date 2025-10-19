@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pitch Card</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-container">
+    <div class="content">
+      <form class="form" onsubmit="return false;">
+        <fieldset>
+          <h1 id="h1">Welcome To Pitch Card!!</h1>
+
+          <label for="name">Name:</label>
+          <input type="text" id="name" placeholder="Enter your name here!">
+
+          <label for="father-name">Father Name:</label>
+          <input type="text" id="father-name" placeholder="Enter your father name here!">
+
+          <label for="email">Email:</label>
+          <input type="email" id="email" placeholder="Enter your email here!">
+
+          <label for="password">Password:</label>
+          <input type="password" id="password" placeholder="Enter your password here!">
+
+          <div class="gender-row">
+            <span>Gender:</span>
+            <label><input type="radio" name="gender" value="male"> Male</label>
+            <label><input type="radio" name="gender" value="female"> Female</label>
+          </div>
+
+          <label for="address">Address:</label>
+          <input type="text" id="address" placeholder="Enter your address here..!">
+
+          <label class="checkbox-row">
+            <input type="checkbox" id="privacy-policy">
+            Do you agree with terms and conditions...
+          </label>
+
+          <div class="controls">
+            <button type="button" onclick="signUp()">Sign Up</button>
+            <button type="button" onclick="signIn()">Sign In</button>
+          </div>
+
+          <div id="message"></div>
+        </fieldset>
+      </form>
+    </div>
+  </div>
+
+  <!-- Firebase SDKs -->
+  <script src="https://www.gstatic.com/firebasejs/12.3.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/12.3.0/firebase-firestore-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/12.3.0/firebase-auth-compat.js"></script>
+
+  <!-- Your Script -->
+  <script src="script.js"></script>
+</body>
+</html>
