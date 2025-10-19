@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Idea Submission</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body onload="checkAuth()">
+  <div id="contain">
+    <button onclick="signOut()" id="SignOut">Sign Out</button>
+    <br><br>
+    <label for="userinfo">Your Ideas:</label>
+    <input type="text" id="userinfo" placeholder="Express your Idea">
+    <button onclick="submitIdea()" id="butt">Submit</button>
+    <br><br>
+    <textarea id="textinfo" readonly></textarea>
+  </div>
+
+  <!-- Firebase SDKs -->
+  <script src="https://www.gstatic.com/firebasejs/12.3.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/12.3.0/firebase-firestore-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/12.3.0/firebase-auth-compat.js"></script>
+
+  <script>
+    const firebaseConfig = {
+      apiKey: "AIzaSyBoIBD1KHiJhZO2n3GWQS9aUByzwxY4b4g",
+      authDomain: "raatonkimhnat.firebaseapp.com",
+      projectId: "raatonkimhnat",
+      storageBucket: "raatonkimhnat.firebasestorage.app",
+      messagingSenderId: "15757145019",
+      appId: "1:15757145019:web:69dbfde47ba09d00360a9e",
+      measurementId: "G-NX7DVFR6DK"
+    };
+    firebase.initializeApp(firebaseConfig);
+    const auth = firebase.auth();
+    const db = firebase.firestore();
+
+  </script>
+  <script src="./script.js"></script>
+</body>
+</html>
