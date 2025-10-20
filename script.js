@@ -1,14 +1,3 @@
-// Initialize Firebase
-const firebaseConfig = {
-  apiKey: "AIzaSyBoIBD1KHiJhZO2n3GWQS9aUByzwxY4b4g",
-  authDomain: "raatonkimhnat.firebaseapp.com",
-  projectId: "raatonkimhnat",
-  storageBucket: "raatonkimhnat.firebasestorage.app",
-  messagingSenderId: "15757145019",
-  appId: "1:15757145019:web:69dbfde47ba09d00360a9e",
-  measurementId: "G-NX7DVFR6DK"
-};
-
 let emailEl = document.getElementById("email");
 let passwordEl = document.getElementById("password");
 let userNameEl = document.getElementById("user-name");
